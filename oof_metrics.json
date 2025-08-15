@@ -1,0 +1,5 @@
+{
+  "model": "baseline_last_or_mean",
+  "description": "Predict last observed demand up to week 145 if available, else pair mean over weeks <=135, else global mean.",
+  "rmsle_valid_weeks_136_145": 0.6761608400194224
+}
